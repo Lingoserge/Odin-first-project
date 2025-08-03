@@ -1,0 +1,2 @@
+# Odin-first-project
+This is my first project from The Odin Project's Foundations curriculum.
